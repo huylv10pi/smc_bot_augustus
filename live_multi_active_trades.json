@@ -5,30 +5,30 @@
     "swing_length": 6,
     "risk_reward": 2.0
   },
-  "updated_at": "2026-12-09T19:12:43.887668+00:00",
+  "updated_at": "2026-12-10T08:21:12.832126+00:00",
   "trackers": {
     "BTC/USDT|5m": {
       "active_trade": {
         "side": "SELL",
-        "entry": 50264.2,
-        "sl": 51202.301765625,
-        "tp": 48387.99646874999,
-        "ob_top": 51100.1015625,
-        "ob_bottom": 50787.19921875,
+        "entry": 48412.1,
+        "sl": 48742.689234375,
+        "tp": 47750.921531249995,
+        "ob_top": 48645.3984375,
+        "ob_bottom": 48505.6015625,
         "size_pct": 95.0,
-        "candle_time": "2026-12-09 19:00:00"
+        "candle_time": "2026-12-10 08:05:00"
       },
-      "last_closed_open_ms": 1796843100000,
-      "wins": 40,
+      "last_closed_open_ms": 1796890500000,
+      "wins": 41,
       "losses": 109,
-      "cum_pnl_pct": -21.732228039157633
+      "cum_pnl_pct": -17.99954447660216
     },
     "PAXG/USDT|5m": {
       "active_trade": null,
-      "last_closed_open_ms": 1796843100000,
+      "last_closed_open_ms": 1796890500000,
       "wins": 35,
-      "losses": 72,
-      "cum_pnl_pct": -0.766374308979868
+      "losses": 73,
+      "cum_pnl_pct": -1.4936185690178638
     }
   }
 }
