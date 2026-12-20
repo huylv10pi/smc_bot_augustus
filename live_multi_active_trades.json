@@ -5,11 +5,11 @@
     "swing_length": 6,
     "risk_reward": 2.0
   },
-  "updated_at": "2026-12-20T14:46:02.395410+00:00",
+  "updated_at": "2026-12-20T18:55:56.049025+00:00",
   "trackers": {
     "BTC/USDT|5m": {
       "active_trade": null,
-      "last_closed_open_ms": 1797777600000,
+      "last_closed_open_ms": 1797792600000,
       "wins": 61,
       "losses": 131,
       "cum_pnl_pct": -6.095021834177001
@@ -25,7 +25,7 @@
         "size_pct": 93.18,
         "candle_time": "2026-12-10 14:35:00"
       },
-      "last_closed_open_ms": 1797777600000,
+      "last_closed_open_ms": 1797792600000,
       "wins": 35,
       "losses": 74,
       "cum_pnl_pct": -1.950784643429116
